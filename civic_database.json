@@ -1,0 +1,42 @@
+{
+    "cases": {
+        "CIV-7201EF": {
+            "status": "open",
+            "messages": [
+                {
+                    "role": "assistant",
+                    "content": "Welcome to CivicAI! Share your name and contact to start.",
+                    "sender_label": "CivicAI",
+                    "timestamp": "10:14"
+                },
+                {
+                    "role": "user",
+                    "content": "my lisence explired what to do?",
+                    "sender_label": "Citizen",
+                    "timestamp": "10:15"
+                }
+            ],
+            "created_at": "2026-02-28 10:14",
+            "metadata": {}
+        },
+        "CIV-D3B670": {
+            "status": "open",
+            "messages": [
+                {
+                    "role": "assistant",
+                    "content": "Welcome to CivicAI! Share your name and contact to start.",
+                    "sender_label": "CivicAI",
+                    "timestamp": "10:24"
+                }
+            ],
+            "created_at": "2026-02-28 10:24",
+            "metadata": {}
+        }
+    },
+    "stats": {
+        "total_cases": 2,
+        "resolved": 0,
+        "escalated": 0,
+        "auto_resolved": 0
+    }
+}
